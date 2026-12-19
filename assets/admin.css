@@ -1,0 +1,220 @@
+/* Connectful admin screen. White cards on the wp-admin grey, one blue. */
+.connectful-wrap {
+	--f-primary: #111214;
+	--f-primary-hover: #2b2d31;
+	--f-blue: #1f5eea;
+	--f-blue-hover: #194fd0;
+	--f-blue-soft: #ebf1fe;
+	--f-ink: #1a1f26;
+	--f-muted: #5a6472;
+	--f-line: #e2e6ec;
+	--f-band: #f4f6f9;
+	--f-good: #1d6b43;
+	--f-good-soft: #e6f4ec;
+	--f-warn: #8a5300;
+	--f-warn-soft: #fcf4e3;
+	--f-danger: #b42828;
+	--f-danger-soft: #fdecec;
+	--f-radius: 14px;
+	max-width: 880px;
+	margin: 0 auto;
+	padding: 8px 20px 48px 0;
+	color: var(--f-ink);
+	font-size: 14px;
+	line-height: 1.5;
+	box-sizing: border-box;
+}
+.connectful-wrap *, .connectful-wrap *::before, .connectful-wrap *::after { box-sizing: border-box; }
+.connectful-wrap h2 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 0 0 6px; color: var(--f-ink); }
+.connectful-wrap h3 { font-size: 15px; line-height: 1.35; font-weight: 600; margin: 0; color: var(--f-ink); }
+.connectful-wrap p { font-size: 14px; }
+.connectful-wrap a { color: var(--f-blue); }
+.connectful-wrap .notice { margin: 12px 0; border-radius: 10px; }
+/* Result banners: the same width as every card on the page (the page column), one style for every message. */
+.cf-notice { margin: 0 0 12px; padding: 12px 16px; border-radius: 12px; font-size: 13px; }
+.cf-notice.is-success { background: var(--f-good-soft, #e9f5ee); color: var(--f-good, #1d6b43); }
+.cf-notice.is-error { background: #fdeeec; color: #c0352b; }
+
+/* Header */
+.connectful-header { display: flex; align-items: center; gap: 12px; min-height: 48px; margin: 8px 0 16px; }
+.connectful-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--f-ink) !important; }
+.connectful-brand h1 { font-size: 20px; font-weight: 700; margin: 0; padding: 0; letter-spacing: -.01em; color: var(--f-ink); }
+.connectful-mark { width: 32px; height: 32px; border-radius: 9px; background: url(logo.svg) center / cover no-repeat; flex: none; }
+.connectful-header > form, .connectful-account-menu { margin-inline-start: auto; }
+
+/* Avatar */
+.connectful-avatar { width: 30px; height: 30px; border-radius: 50%; background: var(--f-blue); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex: none; }
+
+/* Cards */
+.connectful-card { background: #fff; border: 1px solid var(--f-line); border-radius: var(--f-radius); padding: 24px; margin: 0 0 16px; }
+.connectful-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.connectful-card-head a { font-weight: 600; text-decoration: none; }
+.connectful-lead { color: var(--f-muted); margin: 0 0 20px; max-width: 620px; }
+.connectful-note { color: var(--f-muted); font-size: 13px !important; margin: 12px 0 0; }
+.connectful-fineprint { color: var(--f-muted); font-size: 12px !important; margin: 20px 0 0; }
+.connectful-kicker { display: block; color: var(--f-blue); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 6px; }
+.connectful-back { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; text-decoration: none; margin-bottom: 12px; }
+.connectful-back::before { content: ""; width: 7px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-inline-end: 2px; }
+.connectful-setup-top { display: flex; justify-content: space-between; align-items: baseline; }
+.connectful-setup-top .connectful-back { margin: 0; font-size: 13px; }
+.connectful-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.connectful-actions form, .connectful-ai-actions form, .connectful-status-actions form, .connectful-list form { margin: 0; }
+
+/* Buttons */
+/* Buttons: the same system as connectful.ai. One shape (6px radius, 500 weight), three sizes (sm 28px, md 32px,
+   lg 48px), near-black primary, white secondary with a hairline, the site's blue focus ring. */
+.connectful-wrap .connectful-button.button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--f-line); background: #fff; color: var(--f-ink); font-size: 13px; font-weight: 500; line-height: 1; box-shadow: none; text-shadow: none; transition: background-color .15s, border-color .15s; }
+.connectful-wrap .connectful-button.button:hover { background: #f6f6f7; border-color: var(--f-line); color: var(--f-ink); }
+.connectful-wrap .connectful-button.button:focus { box-shadow: none; outline: none; }
+.connectful-wrap .connectful-button.button:focus-visible { outline: 2px solid #1f5eea; outline-offset: 2px; }
+.connectful-wrap .connectful-button.button-primary { background: #111214; border-color: #111214; color: #fff; }
+.connectful-wrap .connectful-button.button-primary:hover, .connectful-wrap .connectful-button.button-primary:focus { background: #2b2d31; border-color: #2b2d31; color: #fff; }
+.connectful-wrap .connectful-button.button-primary:disabled { background: #111214 !important; border-color: #111214 !important; color: #fff !important; opacity: .5; }
+.connectful-wrap .connectful-button.is-large { min-height: 48px; padding: 0 24px; font-size: 16px; }
+.connectful-wrap .connectful-button.is-small { min-height: 28px; padding: 0 10px; font-size: 12px; }
+.connectful-wrap .button-link { color: var(--f-muted); font-weight: 600; text-decoration: none; }
+.connectful-wrap .button-link:hover { color: var(--f-ink); }
+
+/* Setup card */
+.connectful-setup { padding: 32px; }
+.connectful-setup h2 { font-size: 24px; letter-spacing: -.01em; }
+.connectful-setup-action { margin: 4px 0 16px; }
+.connectful-who { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--f-band); border-radius: 12px; margin: 16px 0; overflow-wrap: anywhere; font-size: 15px; }
+.connectful-who .connectful-avatar { width: 40px; height: 40px; font-size: 16px; }
+
+/* Site check */
+.connectful-check { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: var(--f-band); color: var(--f-muted); margin: 0 0 16px; }
+.connectful-check:empty { display: none; }
+.connectful-check[hidden] { display: none; }
+.connectful-check.is-ok { background: var(--f-good-soft); color: var(--f-good); font-weight: 600; }
+.connectful-check.is-note, .connectful-check.is-blocker { display: block; color: var(--f-ink); }
+/* A problem that may stop the connection: plain to see, above the button, which still works. */
+.connectful-check.is-note { background: var(--f-warn-soft); }
+.connectful-check-title { color: var(--f-ink); font-size: 13px; }
+.connectful-check.is-blocker { background: var(--f-danger-soft); }
+.connectful-check-title { display: block; margin-bottom: 6px; }
+.connectful-wrap .cf-recheck.button { margin-top: 12px; }
+.connectful-wrap .connectful-button.is-busy { opacity: .7; cursor: progress; }
+.connectful-check ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.connectful-check li { margin: 0; display: flex; flex-direction: column; }
+.connectful-check li span { color: var(--f-muted); }
+.connectful-card + .connectful-check, .connectful-status-card + .connectful-check { margin-top: -4px; }
+
+/* Spinner and done icon */
+.connectful-spinner { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 2px solid #c9d6f7; border-top-color: var(--f-blue); animation: connectful-spin .9s linear infinite; }
+@keyframes connectful-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .connectful-spinner { animation-duration: 3s; } }
+.connectful-done-icon { width: 22px; height: 22px; flex: none; border-radius: 50%; background: var(--f-good); position: relative; }
+.connectful-done-icon::after { content: ""; position: absolute; width: 5px; height: 10px; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); top: 4px; left: 8px; }
+
+.connectful-main > h2 { margin-top: 8px; }
+.connectful-main > p { color: var(--f-muted); }
+
+/* Technical log */
+.connectful-table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--f-line); border-radius: 12px; }
+.connectful-table-wrap .connectful-table { border: 0; }
+.connectful-table td, .connectful-table th { vertical-align: middle; }
+
+/* Phones */
+@media (max-width: 782px) {
+	.connectful-wrap { padding: 4px 12px 32px 2px; }
+}
+@media (max-width: 600px) {
+	.connectful-card { padding: 18px 16px; border-radius: 12px; }
+	.connectful-setup { padding: 22px 16px; }
+	.connectful-setup h2 { font-size: 21px; }
+	.connectful-wrap .connectful-button.is-large { width: 100%; }
+	.connectful-setup-action form, .connectful-actions form { width: 100%; }
+	.connectful-actions { flex-direction: column; align-items: stretch; }
+}
+
+/* Connected card */
+.cf-icon { width: 18px; height: 18px; flex: none; }
+.cf-chip { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--f-band); color: var(--f-ink); box-shadow: inset 0 0 0 1px var(--f-line); }
+.cf-chip.is-lg { width: 48px; height: 48px; border-radius: 16px; }
+.cf-chip.is-lg .cf-icon { width: 24px; height: 24px; }
+.cf-chip.is-good { background: var(--f-good-soft); color: var(--f-good); box-shadow: none; }
+.cf-chip.is-warn { background: var(--f-warn-soft); color: var(--f-warn); box-shadow: none; }
+.cf-conn { padding: 0; }
+.cf-conn-head { display: flex; align-items: center; gap: 14px; padding: 24px 24px 20px; }
+.cf-conn-title { flex: 1; min-width: 0; }
+.cf-conn-title h2 { margin: 0 !important; font-size: 18px !important; }
+.cf-conn-title p { margin: 2px 0 0; color: var(--f-muted); font-size: 13px !important; overflow-wrap: anywhere; }
+.cf-conn-paused { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 24px 16px; padding: 10px 12px 10px 14px; border-radius: 12px; background: var(--f-warn-soft); color: var(--f-warn); font-size: 13px; }
+.cf-conn-paused form { margin: 0; }
+.cf-conn-rows { margin: 0 24px; border-top: 1px solid var(--f-line); }
+.cf-conn-rows > div { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; border-bottom: 1px solid var(--f-line); }
+.cf-conn-rows dt { color: var(--f-muted); margin: 0; }
+.cf-conn-rows dd { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin: 0; min-width: 0; }
+.cf-badge { padding: 3px 10px; border-radius: 999px; background: var(--f-blue-soft); color: var(--f-blue); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.cf-muted { color: var(--f-muted); }
+.cf-conn-main { display: flex; justify-content: flex-end; padding: 16px 24px 20px; }
+/* Managing lives on connectful.ai: a quiet link-like button at the card's end, not a full-width call to action. */
+.cf-manage .cf-icon { width: 14px; height: 14px; }
+/* The more menu */
+.cf-more { position: relative; flex: none; }
+.cf-more > summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; color: var(--f-muted); cursor: pointer; }
+.cf-more > summary::-webkit-details-marker { display: none; }
+.cf-more > summary:hover, .cf-more[open] > summary { background: var(--f-band); color: var(--f-ink); }
+.cf-more > summary:focus-visible { outline: 2px solid var(--f-blue); outline-offset: 2px; }
+.cf-more-panel { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 20; min-width: 200px; padding: 6px; background: #fff; border: 1px solid var(--f-line); border-radius: 12px; box-shadow: 0 12px 32px rgba(16, 24, 40, .14); }
+.cf-more-panel form { margin: 0; }
+.cf-more-item { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 10px; border: 0; border-radius: 8px; background: none; color: var(--f-ink) !important; font: inherit; text-align: start; text-decoration: none; cursor: pointer; }
+.cf-more-item:hover, .cf-more-item:focus-visible { background: var(--f-band); outline: none; }
+.cf-more-item.is-danger { color: var(--f-danger) !important; }
+.cf-more-item .cf-icon { width: 16px; height: 16px; color: var(--f-muted); }
+/* The dialog clips to its own corners and scrolls inside, so a scrollbar never squares off one side. */
+.cf-app-icon { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; }
+.cf-app-icon svg { width: 18px; height: 18px; }
+.cf-app-icon + .cf-app-icon { margin-inline-start: 6px; }
+@media (max-width: 600px) {
+	.cf-conn-head { padding: 20px 16px 16px; }
+	.cf-conn-paused { margin: 0 16px 14px; }
+	.cf-conn-rows { margin: 0 16px; }
+	.cf-conn-main { padding: 14px 16px 18px; }
+}
+/* Access picker */
+.cf-picker { position: relative; }
+.cf-picker-button { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 10px 0 12px; border: 1px solid var(--f-line); border-radius: 10px; background: #fff; color: var(--f-ink); font: inherit; font-weight: 600; cursor: pointer; }
+.cf-picker-button:hover { border-color: #c9cfd8; }
+.cf-picker-button:focus-visible { outline: 2px solid var(--f-primary); outline-offset: 2px; }
+.cf-picker-button .cf-icon { width: 16px; height: 16px; color: var(--f-muted); }
+.cf-picker-list { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 20; width: 300px; max-width: calc(100vw - 48px); margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--f-line); border-radius: 12px; box-shadow: 0 12px 32px rgba(16, 24, 40, .14); outline: none; }
+.cf-picker-list li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 10px; border-radius: 8px; cursor: pointer; }
+.cf-picker-list li > span { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.cf-picker-list li strong { font-weight: 600; }
+.cf-picker-list li span span { color: var(--f-muted); font-size: 12px; }
+.cf-picker-list li.is-active { background: var(--f-band); }
+.cf-picker-tick { visibility: hidden; color: var(--f-primary); }
+.cf-picker-list li[aria-selected="true"] .cf-picker-tick { visibility: visible; }
+.cf-spinner { display: none; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--f-line); border-top-color: var(--f-primary); animation: cf-spin .8s linear infinite; }
+.is-busy .cf-spinner { display: inline-block; }
+.is-busy .cf-picker-button .cf-icon { display: none; }
+@keyframes cf-spin { to { transform: rotate(360deg); } }
+/* Skip all approvals */
+.cf-row-skip { align-items: flex-start !important; padding: 12px 0; }
+.cf-row-skip dt { display: flex; flex-direction: column; gap: 2px; color: var(--f-ink) !important; }
+.cf-help { color: var(--f-muted); font-size: 12px; }
+.cf-switch { position: relative; flex: none; width: 40px; height: 24px; margin-top: 2px; padding: 0; border: 0; border-radius: 999px; background: #d0d4da; cursor: pointer; transition: background .15s; }
+.cf-switch[aria-checked="true"] { background: var(--f-primary); }
+.cf-switch-knob { position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(16, 24, 40, .2); transition: left .15s; }
+.cf-switch[aria-checked="true"] .cf-switch-knob { left: 19px; }
+.cf-switch:focus-visible { outline: 2px solid var(--f-primary); outline-offset: 2px; }
+.cf-switch.is-busy { opacity: .6; cursor: progress; }
+/* Toast */
+.cf-toast { margin: 12px 24px 0; padding: 10px 14px; border-radius: 10px; background: var(--f-good-soft); color: var(--f-good); font-size: 13px; font-weight: 600; }
+.cf-toast.is-bad { background: var(--f-danger-soft); color: var(--f-danger); }
+@media (max-width: 600px) { .cf-toast { margin: 12px 16px 0; } }
+
+/* MCP URL */
+.cf-mcp { margin: 0 24px 16px; }
+.cf-mcp-label { display: block; margin: 0 0 6px; color: var(--f-muted); font-size: 12px; font-weight: 600; }
+.cf-mcp-field { display: flex; gap: 6px; }
+.connectful-wrap .cf-mcp-input { flex: 1; min-width: 0; height: 32px; margin: 0; padding: 0 10px; border: 1px solid var(--f-line); border-radius: 6px; background: var(--f-band); color: var(--f-ink); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; box-shadow: none; }
+.connectful-wrap .cf-mcp-input:focus { border-color: var(--f-primary); box-shadow: 0 0 0 1px var(--f-primary); outline: none; }
+.connectful-wrap .cf-copy.button { flex: none; gap: 6px; }
+.cf-copy .cf-icon { width: 14px; height: 14px; }
+.cf-copy .cf-copy-done, .cf-copy.is-copied .cf-icon:not(.cf-copy-done) { display: none; }
+.cf-copy.is-copied .cf-copy-done { display: inline-block; color: var(--f-good); }
+.cf-mcp .cf-help { display: block; margin: 6px 0 0; }
+@media (max-width: 600px) { .cf-mcp { margin: 0 16px 14px; } }

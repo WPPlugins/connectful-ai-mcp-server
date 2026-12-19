@@ -1,0 +1,29 @@
+/* Connectful in the WordPress toolbar. */
+#wpadminbar #wp-admin-bar-connectful > .ab-item { display: flex; align-items: center; gap: 6px; }
+#wpadminbar #wp-admin-bar-connectful .ab-icon { width: 18px; height: 18px; margin: 0; padding: 0; float: none; top: 0; background: currentColor; color: inherit; -webkit-mask: url(logo-dots.svg) center / contain no-repeat; mask: url(logo-dots.svg) center / contain no-repeat; }
+#wpadminbar #wp-admin-bar-connectful .ab-icon::before { content: none; }
+#wpadminbar #wp-admin-bar-connectful > .ab-item .ab-icon { background: #a7aaad; }
+#wpadminbar #wp-admin-bar-connectful:hover > .ab-item .ab-icon, #wpadminbar #wp-admin-bar-connectful.hover > .ab-item .ab-icon { background: #72aee6; }
+#wpadminbar .connectful-ab-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #8c8f94; flex: none; }
+#wpadminbar .connectful-ab-dot.is-on { background: #3ccf75; }
+#wpadminbar .connectful-ab-dot.is-paused { background: #f0b849; }
+#wpadminbar #wp-admin-bar-connectful-status > .ab-item { display: flex !important; align-items: center; gap: 8px; color: #c3c4c7; font-weight: 600; }
+#wpadminbar #wp-admin-bar-connectful-status { border-bottom: 1px solid rgba(255, 255, 255, .12); margin-bottom: 4px; padding-bottom: 4px; }
+#wpadminbar #wp-admin-bar-connectful .ab-submenu { min-width: 200px; }
+@media screen and (max-width: 782px) {
+	#wpadminbar li#wp-admin-bar-connectful { display: block; }
+	#wpadminbar #wp-admin-bar-connectful > .ab-item { width: 52px; justify-content: center; position: relative; padding: 0; }
+	#wpadminbar #wp-admin-bar-connectful > .ab-item .ab-label { display: none; }
+	#wpadminbar #wp-admin-bar-connectful > .ab-item .ab-icon { width: 26px; height: 26px; }
+	#wpadminbar #wp-admin-bar-connectful > .ab-item .connectful-ab-dot { position: absolute; top: 12px; right: 11px; width: 9px; height: 9px; box-shadow: 0 0 0 2px #1d2327; }
+	#wpadminbar #wp-admin-bar-connectful .ab-submenu { min-width: 0; }
+	#wpadminbar #wp-admin-bar-connectful .ab-sub-wrapper { position: fixed; left: 0; right: 0; top: 46px; width: auto; }
+	#wpadminbar #wp-admin-bar-connectful .ab-submenu .ab-item { font-size: 16px !important; line-height: 2 !important; }
+}
+#wpadminbar #wp-admin-bar-connectful-toggle > .ab-item { display: flex !important; align-items: center; gap: 8px; }
+#wpadminbar #wp-admin-bar-connectful-toggle { border-bottom: 1px solid rgba(255, 255, 255, .12); margin-bottom: 4px; padding-bottom: 4px; }
+#wpadminbar .connectful-ab-switch { position: relative; width: 26px; height: 14px; flex: none; border-radius: 999px; background: #646970; }
+#wpadminbar .connectful-ab-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 10px; height: 10px; border-radius: 50%; background: #fff; transition: left .15s; }
+#wpadminbar .connectful-ab-switch.is-on { background: #3ccf75; }
+#wpadminbar .connectful-ab-switch.is-on::after { left: 14px; }
+#wpadminbar .connectful-ab-state { font-weight: 600; color: #f0f0f1; }
